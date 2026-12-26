@@ -1,11 +1,15 @@
 # Director V3 field guide
 
-[Read the illustrated guide](https://fadust.github.io/director-v3-guide/)
+[Open the illustrated guide](https://fadust.github.io/director-v3-guide/) · [Extension source](https://github.com/fadust/director-v3) · [Alpha 26 release](https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.26)
 
-A practical English manual for SillyTavern group roleplay with Director V3 Alpha 17. Set up a world narrator, give characters individual lorebooks, make a safe campaign copy and check the first scene.
+Set up a SillyTavern group with individual speakers or a world narrator. Follow the Riverside print shop example to combine character lorebooks into a campaign copy, choose a theme and see which directions reach the speaking prompt.
 
-![Riverside print shop at first light](images/riverside.svg)
+The guide includes five screenshots from a disposable Alpha 26 profile with fictional data and scripted reviews. It covers individual and unified replies, background reviews, swipes, eight specialist skills and lorebook updates.
 
-The guide includes four screenshots from a disposable demonstration, a fictional group, copyable example text and a comparison of the two reply modes. This repository hosts documentation only.
+To install the extension in SillyTavern, use this repository URL.
 
-The page runs as plain HTML, CSS and JavaScript. Open `index.html` or serve the root directory. All illustrations and fonts load locally. Fraunces and Source Sans 3 are distributed under their included SIL Open Font Licenses.
+```text
+https://github.com/fadust/director-v3
+```
+
+This repository hosts the guide. The static page uses HTML, CSS and JavaScript with local illustrations and fonts. Open `index.html` or serve the root directory. Fraunces and Source Sans 3 are distributed under their included SIL Open Font Licenses.
