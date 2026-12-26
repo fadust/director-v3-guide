@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Director V3 · A field guide to SillyTavern group chats</title>
+<meta name="description" content="Set up a world narrator, a cast and a separate campaign lorebook. Follow an illustrated SillyTavern walkthrough with real Alpha 17 screens.">
+<meta name="theme-color" content="#092534">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="images/mark.svg">
+<script src="guide.js" defer></script></head>
+<body>
+<a class="skip" href="#guide">Skip to instructions</a>
+<header id="top"><div class="bar wrap">
+<a class="brand" href="#top"><img src="images/mark.svg" alt="" width="32" height="32">Director V3</a>
+<nav aria-label="Main"><a href="#start">Quick start</a><a href="#roles">Cast</a><a href="#campaign">Lorebooks</a><a href="#fix">Help</a></nav>
+<a class="repo" href="https://github.com/fadust/director-v3-guide">GitHub <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</div></header>
+<main id="guide">
+<div class="cover">
+<img class="river" src="images/riverside.svg" alt="The morning ferry on the river below Nell’s print shop, with two figures in the lighted windows." width="1440" height="548" fetchpriority="high">
+<div class="wrap intro"><h1>One world.<br><em>Many voices.</em></h1>
+<p>A field guide to Director V3 for SillyTavern. Bring a cast together in one scene and keep each character’s original lorebook intact.</p>
+<a class="primary" href="#start">Set up a group <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v15M4 11l6 6 6-6"/></svg></a>
+</div></div>
+<div class="edition"><div class="wrap"><b>Director V3 &nbsp;·&nbsp; Alpha 17</b><span>SillyTavern 1.19.0 or later</span></div></div>
+<div class="pages wrap">
+<aside><details open id="contents"><summary>In this guide</summary>
+<nav aria-label="Contents">
+<a href="#start">Quick start</a><a href="#connect">Connections</a><a href="#cards">Cards &amp; books</a><a href="#group">Group settings</a><a href="#roles">Cast roles</a><a href="#campaign">Campaign copy</a><a href="#play">First scene</a><a href="#changes">Lore updates</a><a href="#skills">Specialist skills</a><a href="#fix">Troubleshooting</a>
+</nav></details></aside>
+<article>
+<section id="start"><h2>Quick start</h2>
+<p class="lead">It’s 8:40 at Riverside. Nell opens the print shop at nine. Kit needs to get the proofs onto the 8:55 ferry. Ada is across town. You play Rowan.</p>
+<p>The world card narrates the scene. The other cards supply the people in it. The Director reads the situation and can offer guidance. SillyTavern’s speaking model writes the reply.</p>
+<ol class="steps">
+<li><a href="#cards">Link the books.</a> Give each character their own World Info book and the world card its setting book.</li>
+<li><a href="#group">Create a group.</a> Add all four cards. Choose <b>Natural order</b> and <b>Swap character cards</b>. Leave Auto Mode off.</li>
+<li><a href="#roles">Assign roles.</a> In Director V3, set Riverside to <b>World + narrator</b> and the three people to <b>Character</b>.</li>
+<li><a href="#campaign">Protect the originals.</a> Check <b>Feedback → Sources</b>, then select <b>Create campaign copy</b>.</li>
+<li><a href="#play">Begin.</a> Check the Director connection, open <b>Scene → Turn on</b> and wait for the first review.</li>
+</ol>
+<p class="note">Already playing? Use <a href="#changes">Import new sources</a> to add a new member’s book to an existing campaign.</p></section>
+
+<section id="connect"><h2>Before you connect</h2>
+<p>This guide assumes you have the Alpha 17 extension package. For a manual install, place its <code>director-v3</code> folder inside your SillyTavern user’s <code>extensions</code> folder. Check that <code>manifest.json</code> sits directly inside <code>director-v3</code>. Reload SillyTavern.</p>
+<p>Open a chat, choose a persona and click the floating clapperboard or open <b>Director V3</b> from Extensions. The gear opens Settings.</p>
+<dl class="key">
+<dt>Director connection</dt><dd>Handles story reviews, private questions and optional audits. Select a saved Chat Completion profile that can return plain JSON, or use <b>Current connection</b>.</dd>
+<dt>Speaking connection</dt><dd>Uses SillyTavern’s main connection to write the actual scene. Choosing a separate Director profile lets you leave this connection alone.</dd>
+<dt>Cost and privacy</dt><dd>Turning on V3 starts a review. The provider receives story context. To limit charges, check the billing policy for each key. A profile name alone cannot enforce a spending limit.</dd>
+</dl></section>
+
+<section id="cards"><h2>Give every card its own book</h2>
+<p>Open each card in Character Management. Choose <b>More → Link to World Info</b>, or Shift-click the Character Lore globe. Choose a <b>Primary Lorebook</b>. Use <b>Additional Lorebooks</b> for any other books that belong to that character. Keep existing links if they’re correct.</p>
+<div class="tablebox"><table><caption>Riverside example</caption><thead><tr><th>Card</th><th>Book</th><th>Example fact</th></tr></thead><tbody>
+<tr><th>Riverside</th><td>Riverside Almanac</td><td>The next ferry after 8:55 leaves at noon.</td></tr>
+<tr><th>Nell</th><td>Nell · The print shop</td><td>She starts the press at nine.</td></tr>
+<tr><th>Kit</th><td>Kit · Deliveries</td><td>He can carry the proofs alone.</td></tr>
+<tr><th>Ada</th><td>Ada · Correspondence</td><td>She is waiting at the post office.</td></tr>
+</tbody></table></div>
+<p>Rowan is your persona. You don’t need a second Rowan card in the group. Unrelated global books and persona lore stay separate.</p></section>
+
+<section id="group"><h2>Build the group</h2>
+<p>In Character Management, choose <b>Create New Chat Group</b>. Add Riverside, Nell, Kit and Ada. Keep Riverside unmuted. Select your persona, then open the group chat.</p>
+<dl class="key">
+<dt>Group reply strategy</dt><dd><b>Natural order.</b> Leave room for the Director to route replies. A manual speaker selection takes priority.</dd>
+<dt>Group generation handling mode</dt><dd><b>Swap character cards.</b> V3 supplies relevant cast profiles to the narrator. Join modes consume more context.</dd>
+<dt>Auto Mode</dt><dd><b>Off.</b> Use Watch when you want the cast to act without a new player message.</dd>
+</dl>
+<h3>Give the opening a common starting point</h3>
+<p>If the cards have incompatible greetings, use the group’s scenario override. V3 can omit recognized competing openings from the generation prompt while the saved messages remain in the chat.</p>
+<div class="sample"><button data-copy="opening" hidden>Copy scenario</button><p id="opening">Saturday, 8:40 a.m. at the Riverside print shop. Nell, Kit and Rowan are having tea before opening at nine. Ada is at the post office across town. Kit has a sealed packet of proofs for the 8:55 ferry and can carry it alone. Rowan decides whether to accompany him.</p></div>
+</section>
+
+<section id="roles"><h2>Decide who speaks</h2>
+<p>Open the clapperboard and choose <b>Cast</b>. The role selector is on the left of each card. Presence is on the right.</p>
+<div class="tabs" aria-label="Group presentation example"><button aria-pressed="true" data-mode="unified">One narrated scene</button><button aria-pressed="false" data-mode="individual">Individual replies</button></div>
+<div class="mode" id="unified"><h3>Unified narrative</h3><p>Choose <b>World + narrator</b> for Riverside and <b>Character</b> for everyone else. Keep the narrator unmuted. Its name labels one integrated reply. The characters do the talking.</p>
+<blockquote><b>Riverside</b><p>“Go on,” Nell says, pushing Kit’s coat across the bench. He tucks the proofs inside. “I’ve got time if the bridge is clear.”</p></blockquote></div>
+<div class="mode" id="individual"><h3>Individual replies</h3><p>Set Riverside to <b>World only</b> and choose <b>Individual replies</b>. Leave the people you want to speak unmuted. You can also leave out the world card entirely. A direct address gets priority. An open turn can bring in up to two speakers.</p>
+<blockquote><b>Nell</b><p>“Go on.” She pushes Kit’s coat across the bench.</p><b>Kit</b><p>“I’ve got time if the bridge is clear.”</p></blockquote></div>
+<p><b>Auto · unify with a narrator</b> chooses the first unmuted narrator. If you have a separate storytelling card, set that card to <b>Narrator</b> and the setting to <b>World only</b>.</p>
+<figure><a href="images/cast.png"><img src="images/cast.png" width="748" height="920" loading="lazy" alt="Cast tab with Riverside set to World + narrator and Nell, Kit and Ada set to Character. All four presence controls are Auto."></a><figcaption>Cast before the first review. Unknown is the current reading. Auto lets V3 update it.</figcaption></figure>
+<h3>Presence and mute</h3>
+<p>Start on <b>Auto</b>. Use <b>Present</b> for someone in the room, <b>Remote</b> for a call or radio link and <b>Away</b> for someone elsewhere. Return to Auto when the correction is over. Muting controls speaking permission. A muted profile can still inform the Director.</p>
+</section>
+
+<section id="campaign"><h2>Make one campaign copy</h2>
+<p>Open <b>Feedback → Sources</b>. Look for the books attached to your group members, including the world card. If a book is missing, reconnect it before copying. With all four Riverside books visible, click <b>Create campaign copy</b> once.</p>
+<figure><a href="images/sources.png"><img src="images/sources.png" width="748" height="610" loading="lazy" alt="Feedback showing four linked source books above Create campaign copy."></a><figcaption>Before copying, check the names. One book can be shared across several cards.</figcaption></figure>
+<p>V3 collects chat lore, primary and additional character books and standalone embedded lore when a card has no primary link. Identical entries share a copy with their source references. The original books remain reusable.</p>
+<p class="note"><b>Keep the campaign out of Global World Info.</b> V3 links the new file to this chat automatically. Leave the original card links in place. You don’t need to bind the campaign manually.</p>
+<figure><a href="images/feedback.png"><img src="images/feedback.png" width="748" height="760" loading="lazy" alt="A V3 Campaign copy with four entries, Import new sources, Audit 30 entries and Manual updates."></a><figcaption>After activation, Feedback shows a unique campaign name and entry count. Import new sources replaces the create button.</figcaption></figure>
+<h3>What actually enters a reply?</h3>
+<p>The campaign makes the books available for scanning. SillyTavern still checks keywords, filters and the World Info budget. A constant entry belonging only to an inactive character can stay out of the scene. A character’s presence can help their filtered entries qualify during unified narration. An explicit narrator exclusion still applies.</p>
+<p>Enabled groups can also scan linked books without a campaign. The copy is useful when you want story-specific revisions and a stable snapshot of the originals.</p></section>
+
+<section id="play"><h2>Run the first scene</h2>
+<p>Open <b>Scene → Turn on</b>. Wait for the first review. Look for the current situation and the <b>Next beat</b> line. The Director can leave the cast room to respond without a cue.</p>
+<figure><a href="images/scene.png"><img src="images/scene.png" width="748" height="610" loading="lazy" alt="Active Scene tab showing the ferry deadline, the current scene and the Watch next beat button."></a><figcaption>One review of the fictional Riverside opening. The demo uses a scripted review to show the controls.</figcaption></figure>
+<div class="sample"><button data-copy="line" hidden>Copy opening line</button><p id="line">Kit, if you miss the 8:55 ferry with the proofs, when can you cross next? I stay at the table with Nell.</p></div>
+<p>In the example, Kit can answer “noon” while Rowan stays put. Ada has no reason to enter. To verify lore activation, inspect the generated prompt for the actual ferry entry. A plausible reply alone cannot prove that the book was loaded.</p>
+<dl class="key">
+<dt>Prepare story</dt><dd>Requests a fresh Director review. Ordinary play already schedules reviews as needed.</dd>
+<dt>Watch next beat</dt><dd>Leave the main composer empty. Request one reply or one group round without adding a player message.</dd>
+<dt>Chat</dt><dd>Ask a private question or propose a direction. Review a suggestion before choosing <b>Use this idea</b>. Use <b>Withdraw</b> to clear guidance.</dd>
+<dt>Story timeline</dt><dd>Check what guidance reached the speaking prompt. Cast and World show verified excerpts. Reveal spoilers for private plans and inferences.</dd>
+<dt>Pause</dt><dd>Stops automatic reviews and scene guidance. SillyTavern returns to its native lore selection. Closing the panel alone leaves V3 active.</dd>
+</dl></section>
+
+<section id="changes"><h2>Keep the campaign current</h2>
+<p>When a fifth character joins, link their book, add them to the group and check their role in Cast. Choose <b>Feedback → Import new sources</b>. Existing books stay frozen at import. A later edit to the original book does not overwrite this campaign.</p>
+<div class="tablebox"><table><caption>Campaign updates</caption><thead><tr><th>Mode</th><th>What V3 can apply</th></tr></thead><tbody>
+<tr><th>Manual</th><td>You review each draft. Start here.</td></tr>
+<tr><th>Assisted</th><td>New keyed entries based on qualifying verbatim cast passages.</td></tr>
+<tr><th>Automatic</th><td>Also appends qualifying passages to existing entries.</td></tr>
+</tbody></table></div>
+<p>Open <b>Feedback → Reveal spoilers</b> to compare the proposal with its evidence. Check names, timing, keys and filters, then choose <b>Apply to copy</b>. A merge keeps the first entry’s settings and disables the second entry in the copy. Review merges and rewrites yourself. <b>Undo latest revision</b> reverses the latest eligible change.</p>
+<p>Use Feedback to edit tracked entries. Direct edits in World Info can conflict with revision recovery. Swiping or editing a supporting turn can change which revisions apply. A fork gets a separate copy on activation.</p>
+<h3>Optional checks</h3>
+<p><b>Audit 30 entries</b> sends one batch and recent scene text to the Director. <b>Check serious consequences on Send</b> adds a pre-send request with the draft and recent messages. A warning lets you edit or send unchanged. Commands and third-party send shortcuts can bypass this check.</p>
+<p class="note"><b>Before sharing a chat or book</b>, check its metadata. Private consultations, plans, source references and alternative outcomes can travel with exports. Spoiler controls only change what the panel displays.</p></section>
+
+<section id="skills"><h2>Six specialist skills</h2>
+<p>V3 checks the latest visible English action and up to two earlier messages. It can send one short hint to the speaker. Selection runs locally and adds no extra Director call. Subtle wording and other languages can lead to a missed cue.</p>
+<dl class="key skills">
+<dt>Combat choreography</dt><dd>Follow reach, grip and injuries through one exchange.</dd>
+<dt>Tactical combat</dt><dd>React to a feint, a threatened objective or an opening while leaving room to counter.</dd>
+<dt>Mystery and investigation</dt><dd>Separate observable evidence from guesses and respect what witnesses can know.</dd>
+<dt>Romance</dt><dd>Follow mutual interest, pace and consent. Respect a change of mind.</dd>
+<dt>Political intrigue</dt><dd>Negotiate within a character’s authority and loyalties.</dd>
+<dt>Long-term story arc</dt><dd>Bring a promise back in light of what has changed. This relies on available history and memory.</dd>
+</dl>
+<p>The Director shares a 10,000-character planning budget across descriptions, personalities and scenarios from up to 12 leading profiles. Messages, roster information and lore use separate context. BaiBai Book can supply longer-term continuity when available.</p>
+</section>
+
+<section id="fix"><h2>Troubleshooting</h2>
+<details><summary>The world card speaks as a person</summary><p>Check <b>Cast → Unified narrative</b>, confirm the active world card is <b>World + narrator</b> and keep it unmuted. Its name above a message is normal. If it acts inside the prose, inspect custom group instructions. Alpha 17 adjusts the exact default final speaker instruction and preserves custom text.</p></details>
+<details><summary>A character’s lorebook seems inactive</summary><p>Check the original link, then <b>Feedback → Sources</b>. Resolve any missing books. Import new bindings into an existing campaign. Verify that V3 is enabled and unpaused, that the entry is enabled, and that its keys, filters and scan depth match the current scene. Check the World Info budget and the actual prompt.</p></details>
+<details><summary>A character is present when they should be away</summary><p>Set that person to <b>Away</b> in Cast. If they can participate by phone, choose <b>Remote</b>. Correct conflicting group scenarios and return the setting to Auto once the scene catches up.</p></details>
+<details><summary>I get separate replies instead of one scene</summary><p>Use <b>Unified narrative</b>, select one unmuted narrator and send an ordinary player message. Manual speaker triggers override normal routing. Check that the Director is active in this chat.</p></details>
+<details><summary>V3 says Narrator V2 is active</summary><p>Use one Director per chat. If this is the chat you want to move to V3, turn off V2 there with <code>/director off</code>, then reopen the V3 panel.</p></details>
+<details><summary>How do I reduce extra requests?</summary><p>Leave Auto Mode off, keep pre-send checks disabled and run audits only when needed. V3 can wait two or three cast replies between reviews. New instructions, a scene change or Watch may prompt an earlier review.</p></details>
+</section>
+</article></div></main>
+<footer><div class="wrap"><div><b>Director V3</b><br>Independent SillyTavern guide by <a href="https://github.com/fadust">fadust</a>. Screens use fictional data.</div><a href="#top">Back to top</a></div></footer>
+<dialog id="zoom" aria-label="Enlarged screenshot"><button autofocus>Close</button><img alt=""></dialog>
+</body></html>
