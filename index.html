@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Director V3 Alpha 26 · A field guide to SillyTavern group chats</title>
-<meta name="description" content="Set up a world narrator, a cast and a separate campaign lorebook. Follow an illustrated SillyTavern walkthrough with Alpha 26 screenshots.">
+<title>Director V3 Alpha 30 · A field guide to SillyTavern group chats</title>
+<meta name="description" content="Set up a world narrator, a cast and a separate campaign lorebook. Follow an illustrated SillyTavern walkthrough with Alpha 30 screenshots.">
 <meta name="theme-color" content="#092534">
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="images/mark.svg">
@@ -22,7 +22,7 @@
 <p>A field guide to Director V3 for SillyTavern. Bring a cast together in one scene and keep each character’s original lorebook intact.</p>
 <a class="primary" href="#start">Set up a group <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v15M4 11l6 6 6-6"/></svg></a>
 </div></div>
-<div class="edition"><div class="wrap"><b>Director V3 &nbsp;·&nbsp; Alpha 26</b><a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.26/director-v3-alpha26.zip">Download ZIP</a></div></div>
+<div class="edition"><div class="wrap"><b>Director V3 &nbsp;·&nbsp; Alpha 30</b><a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.30/director-v3-3.0.0-alpha.30.zip">Download ZIP</a></div></div>
 <div class="pages wrap">
 <aside><details open id="contents"><summary>In this guide</summary>
 <nav aria-label="Contents">
@@ -45,8 +45,8 @@
 <section id="connect"><h2>Install and connect</h2>
 <p>Use SillyTavern 1.19.0 or later. For a new installation, open <b>Extensions → Install extension</b> and paste this repository URL.</p>
 <div class="sample"><button data-copy="install-url" hidden>Copy install URL</button><p id="install-url">https://github.com/fadust/<wbr>director-v3</p></div>
-<p>To install this specific version manually, <a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.26/director-v3-alpha26.zip">download the Alpha 26 ZIP</a>. Create a <code>director-v3</code> folder in your SillyTavern user’s <code>extensions</code> directory and extract the files there. Check that <code>manifest.json</code> sits directly inside <code>director-v3</code>.</p>
-<p class="note"><b>Already using V3?</b> Use the same installation method as before. For a manual update, back up your extension folder and replace its files. Leave your user settings, chats and lorebooks where they are.</p>
+<p>To install this specific version manually, <a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.30/director-v3-3.0.0-alpha.30.zip">download the Alpha 30 ZIP</a>. Extract the included <code>director-v3</code> folder into your SillyTavern user’s <code>extensions</code> directory. Check that <code>manifest.json</code> and <code>instructions.js</code> are directly inside that folder. Avoid a second nested <code>director-v3</code> folder.</p>
+<p class="note"><b>Already using V3?</b> Use the same installation method as before. For a manual update, back up your extension folder and replace its files. Leave your user settings, chats and lorebooks where they are. Reload the SillyTavern tab after saving any draft. Alpha 30 needs no settings migration.</p>
 <p>Reload SillyTavern once after installing or updating. Open a chat, choose a persona and click the floating clapperboard or open <b>Director V3</b> from Extensions. The gear opens Settings.</p>
 <dl class="key">
 <dt>Director connection</dt><dd>Handles story reviews, private questions and optional audits. Select a saved Chat Completion profile that can return plain JSON, or use <b>Current connection</b>.</dd>
@@ -105,10 +105,12 @@
 </section>
 <section id="experience"><h2>Choose an experience</h2>
 <p>Decide what you want the cast to explore. The same ferry deadline could bring out a family rivalry, a race against time or a quiet comedy. In free play, the Director follows the lead you give in the chat.</p>
-<p>From <b>Scene</b>, select <b>Choose experience</b>. The first review can suggest three ideas. <b>Use</b> replaces your draft and <b>Add</b> combines ideas. You can also write your own theme in up to 450 characters.</p>
+<p>From <b>Scene</b>, select <b>Choose experience</b>. The first review can suggest three ideas. <b>Use</b> replaces your draft and <b>Add</b> combines ideas. You can also write your own theme in up to 1,200 characters. Describe the experience and what should bring it about. The speaking model receives this text, so leave out any twist you want to keep hidden from it.</p>
 <figure><a href="images/experience.png"><img src="images/experience.png" width="748" height="610" loading="lazy" alt="Three proposed experiences beside Rowan’s edited theme about Kit earning a delivery. Set experience and Free play are below the draft."></a><figcaption>Rowan chooses family trust and leaves the outcome of the delivery open.</figcaption></figure>
 <div class="sample"><button data-copy="theme" hidden>Copy theme</button><p id="theme">Let the siblings test trust through small decisions at work. Give Kit a chance to earn the delivery. Leave Rowan’s choice open.</p></div>
-<p>Click <b>Set experience</b>. At the next review the Director can suggest a small action for a specific actor. Nell might slide the route log to Kit for his signature. Kit can accept the responsibility or push back. You decide what Rowan does.</p>
+<p>Click <b>Set experience</b>. Rowan can keep talking over tea while Nell slides the route log to Kit for his signature. What matters is that Nell usually signs for every delivery herself. Kit can take responsibility or push back. You decide what Rowan does.</p>
+<p>If two reviews pass without a move, the Director can bring one unfinished part of your theme forward. It can still leave the scene alone. When the story clock approaches a stated deadline, it looks for a choice the actors have earned. If the ferry has already left, the cast has to live with the missed crossing.</p>
+<p class="note"><b>Prefer a quiet scene?</b> Try “A slow morning in the print shop, with affectionate teasing and time to enjoy the rain.” A mood can stand on its own without a goal or deadline.</p>
 <p>Use <b>Edit experience</b> to change direction. <b>Ask for new ideas</b> runs another review and keeps your choice until you replace it. <b>Free play</b> clears the theme. These changes stay with this chat.</p>
 </section>
 <section id="turns"><h2>Play, watch or swipe</h2>
@@ -120,8 +122,10 @@
 <dt>Prepare story</dt><dd>Request a fresh review after a correction or a large jump in the story.</dd>
 <dt>Watch next beat</dt><dd>Leave the main composer empty. Request one reply or one group round without adding a player message.</dd>
 <dt>Chat</dt><dd>Ask a private question or propose a direction. Review a suggestion before choosing <b>Use this idea</b>. Use <b>Withdraw</b> to clear guidance.</dd>
-<dt>Story timeline</dt><dd>Check which cues and specialist hints reached the speaking prompt. Compare them with the actual reply. Actors can adapt or skip a cue. Cast and World show the selected excerpts.</dd>
-<dt>Swipe</dt><dd>When you regenerate a reply, the same speaker can reuse a delivered cue if the preceding scene and direction still match. This includes the second speaker in a group. Switching saved alternatives is local. Only the selected reply counts going forward.</dd>
+<dt>Scene</dt><dd>Check <b>So far</b> and the Director’s reading of where you seem to be heading. If it misreads your play, use <b>Correct this</b> to draft a correction in private chat.</dd>
+<dt>Story timeline</dt><dd>Check which cues and specialist hints reached the speaking prompt. A later review can record how you responded or whether the cast skipped the cue. Compare the actual reply with the selected excerpts in Cast and World.</dd>
+<dt>Plans</dt><dd>Choose <b>Reveal spoilers</b> to inspect possible moves, open promises and the long view. The number out of ten estimates progress toward the goal. Judge the result by what the actors actually did.</dd>
+<dt>Swipe</dt><dd>When you regenerate a reply, the same speaker can reuse a delivered cue if the preceding scene and direction still match. This includes the second speaker in a group. Switching saved alternatives is local. The Director reads the selected swipe when you start typing or send your next line.</dd>
 <dt>Quiet</dt><dd>Try “Give me a little quiet for a minute, please.” A recognized request suppresses optional cues for that turn. Your latest instruction takes priority over an earlier plan.</dd>
 <dt>Pause</dt><dd>Stops automatic reviews and scene guidance. SillyTavern returns to its native lore selection. Closing the panel alone leaves V3 active.</dd>
 </dl></section>
@@ -142,11 +146,11 @@
 <section id="skills"><h2>Eight specialist skills</h2>
 <p>V3 can send one short hint to the speaker. It checks the latest visible English action and up to two earlier messages, and can draw on the Director’s regular review. The hint needs no separate model call. Subtle wording and other languages can lead to a missed cue.</p>
 <dl class="key skills">
-<dt>Social pressure</dt><dd>Let the cast negotiate a responsibility, challenge an order or refuse a demand in character.</dd>
+<dt>Social pressure</dt><dd>Show who has leverage, who is watching and what it costs an actor to push back or give way.</dd>
 <dt>Emotional disclosure</dt><dd>Give an actor room to decide how much to share when trust is at stake.</dd>
 <dt>Combat choreography</dt><dd>Follow reach, grip and injuries through one exchange.</dd>
 <dt>Tactical combat</dt><dd>React to a feint, a threatened objective or an opening while leaving room to counter.</dd>
-<dt>Mystery and investigation</dt><dd>Separate observable evidence from guesses and respect what witnesses can know.</dd>
+<dt>Mystery and investigation</dt><dd>A clue delivered through an actor’s initiative can trigger this hint. It keeps what a witness saw separate from what they suspect. A clearer action in your latest line takes priority.</dd>
 <dt>Romance</dt><dd>Follow mutual interest, pace and consent. Respect a change of mind.</dd>
 <dt>Political intrigue</dt><dd>Negotiate within a character’s authority and loyalties.</dd>
 <dt>Long-term story arc</dt><dd>Bring a promise back in light of what has changed. This relies on available history and memory.</dd>
@@ -160,11 +164,11 @@
 <details><summary>A character is present when they should be away</summary><p>Set that person to <b>Away</b> in Cast. If they can participate by phone, choose <b>Remote</b>. Correct conflicting group scenarios and return the setting to Auto once the scene catches up.</p></details>
 <details><summary>I get separate replies instead of one scene</summary><p>Use <b>Unified narrative</b>, select one unmuted narrator and send an ordinary player message. Manual speaker triggers override normal routing. Check that the Director is active in this chat.</p></details>
 <details><summary>V3 says Narrator V2 is active</summary><p>Use one Director per chat. If this is the chat you want to move to V3, turn off V2 there with <code>/director off</code>, then reopen the V3 panel.</p></details>
-<details><summary>Why did the Director miss a detail?</summary><p>Check the selected reply, then compare the Cast and World excerpts with the actual action. In Alpha 26 the latest pair of messages shares 3,400 characters, so a short player line leaves more room for a long answer. A model can still confuse an offer with a completed action. Correct the fact in private chat and use <b>Prepare story</b> to refresh the reading.</p></details>
+<details><summary>Why did the Director miss a detail?</summary><p>Check the selected reply, then compare the Cast and World excerpts with the actual action. Alpha 30 reads up to 6,000 characters of the latest cast reply after filtering out bookkeeping and image markup. A model can still confuse an offer with a completed action. Correct the fact in private chat and use <b>Prepare story</b> to refresh the reading.</p></details>
 <details><summary>What happens when Book or Image updates a reply?</summary><p>A late BaiBai Image tag keeps the reading for the same reply. A real story edit or a different swipe can change it. If BaiBai Book blocks a send, clear its missing summaries before continuing. The Director skips Book’s marked backlog notice.</p></details>
 <details><summary>How do I reduce extra requests?</summary><p>Ordinary replies and completed rounds trigger background reviews. Use <b>Pause</b> when you want to play without them. Keep Auto Mode off, leave pre-send checks disabled and run audits or new idea requests only when you need them.</p></details>
 </section>
 </article></div></main>
-<footer><div class="wrap"><div><b>Director V3</b><br>Independent SillyTavern guide by <a href="https://github.com/fadust">fadust</a>. Screens use fictional data. <a href="https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.26">Release notes</a> · <a href="https://github.com/fadust/director-v3-guide">Guide source</a></div><a href="#top">Back to top</a></div></footer>
+<footer><div class="wrap"><div><b>Director V3</b><br>Independent SillyTavern guide by <a href="https://github.com/fadust">fadust</a>. Screens use fictional data. <a href="https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.30">Release notes</a> · <a href="https://github.com/fadust/director-v3-guide">Guide source</a></div><a href="#top">Back to top</a></div></footer>
 <dialog id="zoom" aria-label="Enlarged screenshot"><button autofocus>Close</button><img alt=""></dialog>
 </body></html>
