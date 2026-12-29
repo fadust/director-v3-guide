@@ -1,8 +1,10 @@
 # Director V3 field guide
 
-[Open the illustrated guide](https://fadust.github.io/director-v3-guide/) · [Extension source](https://github.com/fadust/director-v3) · [Alpha 33.1 release](https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.33.1)
+[Open the illustrated guide](https://fadust.github.io/director-v3-guide/) · [Extension source](https://github.com/fadust/director-v3) · [Alpha 33.2 Trial 4 release](https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.33.2.trial.4)
 
 Set up a SillyTavern group with individual speakers or a world narrator. Follow the Riverside print shop example to combine character lorebooks into a chat lorebook, choose a theme and see which directions reach the speaking prompt.
+
+[Updating a chat](https://fadust.github.io/director-v3-guide/#upgrade) explains how to keep the current settings and story. [Editing Cast](https://fadust.github.io/director-v3-guide/#cast-edits) covers corrections, later developments and how to keep, replace or clear a guess in Trial 4.
 
 The guide includes five screenshots from a disposable Alpha 33.1 profile with fictional data and scripted reviews. It covers individual and unified replies, background reviews, swipes, eight specialist skills and lorebook updates. The walkthrough also covers updating an existing chat, correcting a Cast entry, using nicknames and checking a delivered direction.
 

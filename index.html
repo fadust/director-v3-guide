@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Director V3 Alpha 33.1 · A field guide to SillyTavern group chats</title>
-<meta name="description" content="Install or update Director V3 Alpha 33.1 for SillyTavern. Follow a four-card group through Cast, its chat lorebook, player choices and swipes.">
+<title>Director V3 Alpha 33.2 Trial 4 · A field guide to SillyTavern group chats</title>
+<meta name="description" content="Install or update Director V3 Alpha 33.2 Trial 4 for SillyTavern. Follow a four-card group through Cast, its chat lorebook, player choices and swipes.">
 <meta name="theme-color" content="#092534">
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="images/mark.svg">
@@ -22,7 +22,7 @@
 <p>A field guide to Director V3 for SillyTavern. Bring a cast together in one scene and keep each character’s original lorebook intact.</p>
 <a class="primary" href="#start">Set up a group <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v15M4 11l6 6 6-6"/></svg></a>
 </div></div>
-<div class="edition"><div class="wrap"><b>Director V3 &nbsp;·&nbsp; Alpha 33.1</b><a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.33.1/director-v3-3.0.0-alpha.33.1.zip">Download ZIP</a></div></div>
+<div class="edition"><div class="wrap"><b>Director V3 &nbsp;·&nbsp; Alpha 33.2 Trial 4</b><a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.33.2.trial.4/director-v3-3.0.0-alpha.33.2.trial.4.zip">Download ZIP</a></div></div>
 <div class="pages wrap">
 <aside><details open id="contents"><summary>In this guide</summary>
 <nav aria-label="Contents">
@@ -45,12 +45,12 @@
 <section id="connect"><h2>Install and connect</h2>
 <p>Use SillyTavern 1.19.0 or later. For a new installation, open <b>Extensions → Install extension</b> and paste this repository URL.</p>
 <div class="sample"><button data-copy="install-url" hidden>Copy install URL</button><p id="install-url">https://github.com/fadust/<wbr>director-v3</p></div>
-<p>To install this specific version manually, <a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.33.1/director-v3-3.0.0-alpha.33.1.zip">download the Alpha 33.1 ZIP</a>. Extract the included <code>director-v3</code> folder into your SillyTavern user’s <code>extensions</code> directory. Check that <code>manifest.json</code> and <code>instructions.js</code> are directly inside that folder. Avoid a second nested <code>director-v3</code> folder.</p>
+<p>To install this specific version manually, <a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.33.2.trial.4/director-v3-3.0.0-alpha.33.2.trial.4.zip">download the Alpha 33.2 Trial 4 ZIP</a>. Extract the included <code>director-v3</code> folder into your SillyTavern user’s <code>extensions</code> directory. Check that <code>manifest.json</code> and <code>instructions.js</code> are directly inside that folder. Avoid a second nested <code>director-v3</code> folder.</p>
 <h3 id="upgrade">Update an existing chat</h3>
 <ol class="steps">
 <li><b>Save your draft.</b> Wait for the current reply and any review to finish. Update through Extensions if you installed from GitHub. For a manual install, back up the extension folder and replace it with the one in the ZIP.</li>
 <li><b>Keep your story.</b> Leave your Cast, lorebooks, chats, settings and connection profiles in place. You can leave the Director enabled.</li>
-<li><b>Reload SillyTavern once.</b> Reopen the same chat. Check your experience, a familiar person in Cast and the source list in Lorebook. An existing Alpha 32.47 chat syncs its book when opened.</li>
+<li><b>Reload SillyTavern once.</b> Reopen the same chat. Check your experience, a familiar person in Cast and the source list in Lorebook. Trial 4 starts protecting earlier Cast edits when you open the chat.</li>
 </ol>
 <p class="note">A normal upgrade needs no reset. <b>Review now</b> asks for a fresh reading and may call your provider. Use it when the reading is out of date. Custom prompt edits stay in effect.</p>
 <p>For a new install, reload SillyTavern, open a chat and choose a persona. Click the floating clapperboard or open <b>Director V3</b> from Extensions. The gear opens Settings.</p>
@@ -149,6 +149,11 @@
 <tr><th>Lorebook</th><td>Check places, objects and established world facts. Use <b>Update now</b> for recent changes. Inspect the supporting passage before undoing a change.</td></tr>
 <tr><th>Feedback</th><td>Review a conflict before choosing which account to keep. <b>Compare lorebook with Cast</b> can help find a disagreement.</td></tr>
 </tbody></table></div>
+<h3 id="cast-edits">Correct a fact or keep a guess</h3>
+<p>Suppose Kit has taken over the print shop but his card still calls him an apprentice. Open <b>Cast → Kit → Edit</b> and enter <code>Kit now runs the print shop.</code> under <b>Changed in play</b>. Edits save as you go. Choose <b>Done</b>. His earlier work as an apprentice stays in the story. Refreshing the card or reading an old summary leaves the correction in place.</p>
+<p>The managed Cast entry follows confirmed changes. Original books and locked entries stay intact. Later play can change Kit’s role again. A return to a recently replaced description needs support from two later moments.</p>
+<p>For a missing age range, appearance, personality or voice, a profile update may offer a <b>Guess</b>. The writer can use it where the story leaves room. Choose <b>Keep</b> to confirm it, edit the suggestion, or clear it to leave the field blank. A guess stays out of the lorebook and the Director’s evidence until you confirm it or the story establishes it.</p>
+<p>With BaiBai Book, a regular profile update can check up to six recent messages for changes the summary missed. Use <b>Refresh profiles</b> if you want to run that check now.</p>
 <p><b>One person, two names.</b> If Nell also goes by Pip, keep one actor and state the nickname in her entry. For example, write <code>Nell goes by Pip.</code> A shared job or surname alone does not establish an alias.</p>
 <p>After an edit, check the next reply and a swipe. If the writer misses a detail, inspect the actual prompt and the World Info budget. The Director respects entries switched off in World Info. When space runs out after a profile is re-enabled, some core traits can still be missing.</p>
 <h3>Optional draft check</h3>
@@ -181,6 +186,6 @@
 <details><summary>How do I reduce extra requests?</summary><p>Use <b>Pause</b> to play without automatic reviews. Keep Auto Mode off. Leave the draft check disabled and ask for refreshed profiles or new ideas only when useful.</p></details>
 </section>
 </article></div></main>
-<footer><div class="wrap"><div><b>Director V3</b><br>Independent SillyTavern guide by <a href="https://github.com/fadust">fadust</a>. Screens use fictional data. <a href="https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.33.1">Release notes</a> · <a href="https://github.com/fadust/director-v3-guide">Guide source</a></div><a href="#top">Back to top</a></div></footer>
+<footer><div class="wrap"><div><b>Director V3</b><br>Independent SillyTavern guide by <a href="https://github.com/fadust">fadust</a>. Screens use fictional data. <a href="https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.33.2.trial.4">Release notes</a> · <a href="https://github.com/fadust/director-v3-guide">Guide source</a></div><a href="#top">Back to top</a></div></footer>
 <dialog id="zoom" aria-label="Enlarged screenshot"><button autofocus>Close</button><img alt=""></dialog>
 </body></html>
