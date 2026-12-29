@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Director V3 Alpha 30 · A field guide to SillyTavern group chats</title>
-<meta name="description" content="Set up a world narrator, a cast and a separate campaign lorebook. Follow an illustrated SillyTavern walkthrough with Alpha 30 screenshots.">
+<title>Director V3 Alpha 33.1 · A field guide to SillyTavern group chats</title>
+<meta name="description" content="Install or update Director V3 Alpha 33.1 for SillyTavern. Follow a four-card group through Cast, its chat lorebook, player choices and swipes.">
 <meta name="theme-color" content="#092534">
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="images/mark.svg">
@@ -22,11 +22,11 @@
 <p>A field guide to Director V3 for SillyTavern. Bring a cast together in one scene and keep each character’s original lorebook intact.</p>
 <a class="primary" href="#start">Set up a group <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v15M4 11l6 6 6-6"/></svg></a>
 </div></div>
-<div class="edition"><div class="wrap"><b>Director V3 &nbsp;·&nbsp; Alpha 30</b><a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.30/director-v3-3.0.0-alpha.30.zip">Download ZIP</a></div></div>
+<div class="edition"><div class="wrap"><b>Director V3 &nbsp;·&nbsp; Alpha 33.1</b><a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.33.1/director-v3-3.0.0-alpha.33.1.zip">Download ZIP</a></div></div>
 <div class="pages wrap">
 <aside><details open id="contents"><summary>In this guide</summary>
 <nav aria-label="Contents">
-<a href="#start">Quick start</a><a href="#connect">Install &amp; connect</a><a href="#cards">Cards &amp; books</a><a href="#group">Group settings</a><a href="#roles">Cast roles</a><a href="#campaign">Campaign copy</a><a href="#play">First scene</a><a href="#experience">Choose an experience</a><a href="#turns">Turns &amp; swipes</a><a href="#changes">Lore updates</a><a href="#skills">Specialist skills</a><a href="#fix">Troubleshooting</a>
+<a href="#start">Quick start</a><a href="#connect">Install &amp; connect</a><a href="#cards">Cards &amp; books</a><a href="#group">Group settings</a><a href="#roles">Cast roles</a><a href="#campaign">Chat lorebook</a><a href="#play">First scene</a><a href="#experience">Choose an experience</a><a href="#turns">Turns &amp; swipes</a><a href="#changes">Lore updates</a><a href="#skills">Specialist skills</a><a href="#fix">Troubleshooting</a>
 </nav></details></aside>
 <article>
 <section id="start"><h2>Quick start</h2>
@@ -37,19 +37,25 @@
 <li><a href="#cards">Link the books.</a> Give each character their own World Info book and the world card its setting book.</li>
 <li><a href="#group">Create a group.</a> Add all four cards. Choose <b>Natural order</b> and <b>Swap character cards</b>. Leave Auto Mode off.</li>
 <li><a href="#roles">Assign roles.</a> In Director V3, set Riverside to <b>World + narrator</b> and the three people to <b>Character</b>.</li>
-<li><a href="#campaign">Protect the originals.</a> Check <b>Feedback → Sources</b>, then select <b>Create campaign copy</b>.</li>
-<li><a href="#play">Begin.</a> Open <b>Scene → Turn on</b> and wait for the first review. <a href="#experience">Choose an experience</a> or start in free play.</li>
+<li><a href="#play">Turn on the Director.</a> Go to <b>Scene → Turn on</b> and wait for the first review. <a href="#experience">Choose an experience</a> or start in free play.</li>
+<li><a href="#campaign">Check the chat lorebook.</a> In <b>Lorebook → More</b>, look for the four source books. The Director makes the copy automatically.</li>
 </ol>
-<p class="note">Already playing? Use <a href="#changes">Import new sources</a> to add a new member’s book to an existing campaign.</p></section>
+<p class="note"><b>Already playing?</b> <a href="#upgrade">Update in place</a> and keep the chat, Cast and lorebook you already have.</p></section>
 
 <section id="connect"><h2>Install and connect</h2>
 <p>Use SillyTavern 1.19.0 or later. For a new installation, open <b>Extensions → Install extension</b> and paste this repository URL.</p>
 <div class="sample"><button data-copy="install-url" hidden>Copy install URL</button><p id="install-url">https://github.com/fadust/<wbr>director-v3</p></div>
-<p>To install this specific version manually, <a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.30/director-v3-3.0.0-alpha.30.zip">download the Alpha 30 ZIP</a>. Extract the included <code>director-v3</code> folder into your SillyTavern user’s <code>extensions</code> directory. Check that <code>manifest.json</code> and <code>instructions.js</code> are directly inside that folder. Avoid a second nested <code>director-v3</code> folder.</p>
-<p class="note"><b>Already using V3?</b> Use the same installation method as before. For a manual update, back up your extension folder and replace its files. Leave your user settings, chats and lorebooks where they are. Reload the SillyTavern tab after saving any draft. Alpha 30 needs no settings migration.</p>
-<p>Reload SillyTavern once after installing or updating. Open a chat, choose a persona and click the floating clapperboard or open <b>Director V3</b> from Extensions. The gear opens Settings.</p>
+<p>To install this specific version manually, <a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.33.1/director-v3-3.0.0-alpha.33.1.zip">download the Alpha 33.1 ZIP</a>. Extract the included <code>director-v3</code> folder into your SillyTavern user’s <code>extensions</code> directory. Check that <code>manifest.json</code> and <code>instructions.js</code> are directly inside that folder. Avoid a second nested <code>director-v3</code> folder.</p>
+<h3 id="upgrade">Update an existing chat</h3>
+<ol class="steps">
+<li><b>Save your draft.</b> Wait for the current reply and any review to finish. Update through Extensions if you installed from GitHub. For a manual install, back up the extension folder and replace it with the one in the ZIP.</li>
+<li><b>Keep your story.</b> Leave your Cast, lorebooks, chats, settings and connection profiles in place. You can leave the Director enabled.</li>
+<li><b>Reload SillyTavern once.</b> Reopen the same chat. Check your experience, a familiar person in Cast and the source list in Lorebook. An existing Alpha 32.47 chat syncs its book when opened.</li>
+</ol>
+<p class="note">A normal upgrade needs no reset. <b>Review now</b> asks for a fresh reading and may call your provider. Use it when the reading is out of date. Custom prompt edits stay in effect.</p>
+<p>For a new install, reload SillyTavern, open a chat and choose a persona. Click the floating clapperboard or open <b>Director V3</b> from Extensions. The gear opens Settings.</p>
 <dl class="key">
-<dt>Director connection</dt><dd>Handles story reviews, private questions and optional audits. Select a saved Chat Completion profile that can return plain JSON, or use <b>Current connection</b>.</dd>
+<dt>Director connection</dt><dd>Choose a saved Chat Completion profile that can return JSON or keep the current connection. This model reads the story, proposes directions and answers private questions.</dd>
 <dt>Speaking connection</dt><dd>Uses SillyTavern’s main connection to write the actual scene. Choosing a separate Director profile lets you leave this connection alone.</dd>
 <dt>Cost and privacy</dt><dd>Turning on V3 starts a review. The provider receives story context. To limit charges, check the billing policy for each key. A profile name alone cannot enforce a spending limit.</dd>
 </dl></section>
@@ -77,39 +83,39 @@
 </section>
 
 <section id="roles"><h2>Decide who speaks</h2>
-<p>Open the clapperboard and choose <b>Cast</b>. The role selector is on the left of each card. Presence is on the right.</p>
+<p>Open the clapperboard and choose <b>Cast</b>. In a SillyTavern group, each card has a role and presence selector. A single card describing several people still counts as one card. Its Cast tab can show individual people without the group selectors.</p>
 <div class="tabs" aria-label="Group presentation example"><button aria-pressed="true" data-mode="unified">One narrated scene</button><button aria-pressed="false" data-mode="individual">Individual replies</button></div>
 <div class="mode" id="unified"><h3>Unified narrative</h3><p>Choose <b>World + narrator</b> for Riverside and <b>Character</b> for everyone else. Keep the narrator unmuted. Its name labels one integrated reply. The characters do the talking.</p>
 <blockquote><b>Riverside</b><p>“Go on,” Nell says, pushing Kit’s coat across the bench. He tucks the proofs inside. “I’ve got time if the bridge is clear.”</p></blockquote></div>
 <div class="mode" id="individual"><h3>Individual replies</h3><p>Set Riverside to <b>World only</b> and choose <b>Individual replies</b>. Leave the people you want to speak unmuted. You can also leave out the world card entirely. A direct address gets priority. An open turn can bring in up to two speakers.</p>
 <blockquote><b>Nell</b><p>“Go on.” She pushes Kit’s coat across the bench.</p><b>Kit</b><p>“I’ve got time if the bridge is clear.”</p></blockquote></div>
 <p><b>Auto · unify with a narrator</b> chooses the first unmuted narrator. If you have a separate storytelling card, set that card to <b>Narrator</b> and the setting to <b>World only</b>.</p>
-<figure><a href="images/cast.png"><img src="images/cast.png" width="748" height="1020" loading="lazy" alt="Cast tab with Riverside set to World + narrator and Nell, Kit and Ada set to Character. All four presence controls are Auto."></a><figcaption>Cast before the first review. Unknown is the current reading. Auto lets V3 update it.</figcaption></figure>
+<figure><a href="images/cast.png"><img src="images/cast.png" width="748" height="1220" loading="lazy" alt="Riverside is World + narrator. Nell, Kit and Ada are characters with presence set to Auto."></a><figcaption>Before the first review, Unknown means the Director has yet to establish who is present. Auto lets it follow the scene.</figcaption></figure>
 <h3>Presence and mute</h3>
 <p>Start on <b>Auto</b>. Use <b>Present</b> for someone in the room, <b>Remote</b> for a call or radio link and <b>Away</b> for someone elsewhere. Return to Auto when the correction is over. Muting controls speaking permission. A muted profile can still inform the Director.</p>
 </section>
 
-<section id="campaign"><h2>Make one campaign copy</h2>
-<p>Open <b>Feedback → Sources</b>. Look for the books attached to your group members, including the world card. If a book is missing, reconnect it before copying. With all four Riverside books visible, click <b>Create campaign copy</b> once.</p>
-<figure><a href="images/sources.png"><img src="images/sources.png" width="748" height="705" loading="lazy" alt="Feedback showing four linked source books above Create campaign copy."></a><figcaption>Before copying, check the names. One book can be shared across several cards.</figcaption></figure>
-<p>V3 collects chat lore, primary and additional character books and standalone embedded lore when a card has no primary link. Identical entries share a copy with their source references. The original books remain reusable.</p>
-<p class="note"><b>Keep the campaign out of Global World Info.</b> V3 links the new file to this chat automatically. Leave the original card links in place. You don’t need to bind the campaign manually.</p>
-<figure><a href="images/feedback.png"><img src="images/feedback.png" width="748" height="820" loading="lazy" alt="A V3 Campaign copy with four entries, Import new sources, Audit 30 entries and Manual updates."></a><figcaption>After activation, Feedback shows a unique campaign name and entry count. Import new sources replaces the create button.</figcaption></figure>
+<section id="campaign"><h2>Check the chat lorebook</h2>
+<p>When you turn the Director on, it creates a World Info book for this chat. Open <b>Lorebook → More</b> to see the name and source list. Riverside has four sources, including Ada’s book while she’s across town.</p>
+<figure><a href="images/sources.png"><img src="images/sources.png" width="748" height="550" loading="lazy" alt="The Lorebook tab lists the four source books under More."></a><figcaption>More shows which books were copied. Open in World Info takes you to this chat’s copy.</figcaption></figure>
+<p>V3 copies the chat book and the cards’ linked material, including embedded entries where available. The original books remain reusable in other stories. A branch gets its own copy. A campaign copy from an earlier version carries over.</p>
+<p class="note"><b>Keep the original card links.</b> Leave the chat copy out of Global World Info. <b>More → Use the original lorebooks</b> switches this chat back to its sources while keeping its copy.</p>
+<figure><a href="images/feedback.png"><img src="images/feedback.png" width="748" height="726" loading="lazy" alt="The four entries for ferry, press, proofs and post office use trigger words."></a><figcaption>Choose Show spoilers to see hidden entries. Each row has its own activation setting.</figcaption></figure>
 <h3>What actually enters a reply?</h3>
-<p>The campaign makes the books available for scanning. SillyTavern still checks keywords, filters and the World Info budget. A constant entry belonging only to an inactive character can stay out of the scene. A character’s presence can help their filtered entries qualify during unified narration. An explicit narrator exclusion still applies.</p>
-<p>Enabled groups can also scan linked books without a campaign. The copy is useful when you want story-specific revisions and a stable snapshot of the originals.</p></section>
+<p>SillyTavern still applies trigger words, filters and the available World Info budget. A mention of the ferry can bring in its schedule. It gives nobody knowledge of what Ada is doing at the post office.</p>
+<p>Cast maintains current details for named actors. If an earlier Director record exists, the current information comes first and the older text provides background. When World Info drops a called actor, a short reminder can carry the missing facts. The direction itself stays focused on what the actor wants.</p></section>
 
 <section id="play"><h2>Run the first scene</h2>
-<p>Open <b>Scene → Turn on</b>. Wait for the first review. Look for the current situation and the <b>Next beat</b> line. The Director can leave the cast room to respond without a cue.</p>
-<figure><a href="images/scene.png"><img src="images/scene.png" width="748" height="750" loading="lazy" alt="The Scene tab shows three experience ideas, a ferry deadline and an optional character motive ready for the next reply."></a><figcaption>One review of the fictional Riverside opening. The demo uses a scripted review to show the controls.</figcaption></figure>
+<p>In <b>Scene</b>, check the situation and <b>Next beat</b>. The Director may let the cast respond without a cue. Use <b>Genre</b> for the kind of world the characters inhabit, such as a small-town comedy. Leave it empty to use the card.</p>
+<figure><a href="images/scene.png"><img src="images/scene.png" width="748" height="785" loading="lazy" alt="Active Scene tab with the ferry deadline, an open next beat, Watch next beat and Genre."></a><figcaption>The ferry deadline matters, but Nell and Kit still have time to talk. This example uses a scripted review.</figcaption></figure>
 </section>
 <section id="experience"><h2>Choose an experience</h2>
 <p>Decide what you want the cast to explore. The same ferry deadline could bring out a family rivalry, a race against time or a quiet comedy. In free play, the Director follows the lead you give in the chat.</p>
-<p>From <b>Scene</b>, select <b>Choose experience</b>. The first review can suggest three ideas. <b>Use</b> replaces your draft and <b>Add</b> combines ideas. You can also write your own theme in up to 1,200 characters. Describe the experience and what should bring it about. The speaking model receives this text, so leave out any twist you want to keep hidden from it.</p>
-<figure><a href="images/experience.png"><img src="images/experience.png" width="748" height="610" loading="lazy" alt="Three proposed experiences beside Rowan’s edited theme about Kit earning a delivery. Set experience and Free play are below the draft."></a><figcaption>Rowan chooses family trust and leaves the outcome of the delivery open.</figcaption></figure>
+<p>From <b>Scene</b>, select <b>Choose experience</b>. The first review can suggest three ideas. <b>Use</b> replaces your draft and <b>Add</b> combines ideas. You can also write your own theme in up to 2,500 characters. Describe the experience and what should bring it about. The speaking model receives this text, so leave out any twist you want to keep hidden from it.</p>
+<figure><a href="images/experience.png"><img src="images/experience.png" width="748" height="570" loading="lazy" alt="Three proposed experiences beside Rowan’s draft and the Set experience button."></a><figcaption>Rowan chooses family trust and leaves the outcome of the delivery open.</figcaption></figure>
 <div class="sample"><button data-copy="theme" hidden>Copy theme</button><p id="theme">Let the siblings test trust through small decisions at work. Give Kit a chance to earn the delivery. Leave Rowan’s choice open.</p></div>
 <p>Click <b>Set experience</b>. Rowan can keep talking over tea while Nell slides the route log to Kit for his signature. What matters is that Nell usually signs for every delivery herself. Kit can take responsibility or push back. You decide what Rowan does.</p>
-<p>If two reviews pass without a move, the Director can bring one unfinished part of your theme forward. It can still leave the scene alone. When the story clock approaches a stated deadline, it looks for a choice the actors have earned. If the ferry has already left, the cast has to live with the missed crossing.</p>
+<p>The Director can keep that goal in mind during an ordinary breakfast. A reason to act might be that Nell sees Kit packing the parcel without the route log. If Kit has already taken responsibility, let that choice play out. An unfinished goal alone cannot justify an interruption.</p>
 <p class="note"><b>Prefer a quiet scene?</b> Try “A slow morning in the print shop, with affectionate teasing and time to enjoy the rain.” A mood can stand on its own without a goal or deadline.</p>
 <p>Use <b>Edit experience</b> to change direction. <b>Ask for new ideas</b> runs another review and keeps your choice until you replace it. <b>Free play</b> clears the theme. These changes stay with this chat.</p>
 </section>
@@ -117,34 +123,40 @@
 <p>Try the first line below. It gives Kit a concrete question and tells the narrator where Rowan stays.</p>
 <div class="sample"><button data-copy="line" hidden>Copy opening line</button><p id="line">Kit, if you miss the 8:55 ferry with the proofs, when can you cross next? I stay at the table with Nell.</p></div>
 <p>In the example, Kit can answer “noon” while Rowan stays put. Ada has no reason to enter. To verify lore activation, inspect the generated prompt for the actual ferry entry. A plausible reply alone cannot prove that the book was loaded.</p>
+<h3>Who is directing this turn?</h3>
+<dl class="key">
+<dt>Playing Rowan</dt><dd>“I count the takings and ask Kit to fetch his coat.” You act in character. Kit can decide how to respond.</dd>
+<dt>Setting the scene</dt><dd>“At dawn, the shop is empty. I open the till.” The time and empty shop stand. The Director can leave a prepared move behind if the scene has changed.</dd>
+<dt>Directing the event</dt><dd>“The ferry arrives early. Kit runs down the pier and Nell calls him back.” You supplied the event. The writer has room to carry it through.</dd>
+</dl>
 <dl class="key">
 <dt>Background review</dt><dd>After a normal reply or completed group round, the Director reads what happened and prepares a possible next action. You can read or type while it works. Sending early can mean waiting for the review to finish.</dd>
-<dt>Prepare story</dt><dd>Request a fresh review after a correction or a large jump in the story.</dd>
+<dt>Review now</dt><dd>Request a fresh reading after a correction or a large jump in the story. The chat keeps its history.</dd>
 <dt>Watch next beat</dt><dd>Leave the main composer empty. Request one reply or one group round without adding a player message.</dd>
-<dt>Chat</dt><dd>Ask a private question or propose a direction. Review a suggestion before choosing <b>Use this idea</b>. Use <b>Withdraw</b> to clear guidance.</dd>
+<dt>Chat</dt><dd>Ask a private question or propose a direction. Read the suggestion before accepting it. <b>Withdraw</b> clears active guidance.</dd>
 <dt>Scene</dt><dd>Check <b>So far</b> and the Director’s reading of where you seem to be heading. If it misreads your play, use <b>Correct this</b> to draft a correction in private chat.</dd>
-<dt>Story timeline</dt><dd>Check which cues and specialist hints reached the speaking prompt. A later review can record how you responded or whether the cast skipped the cue. Compare the actual reply with the selected excerpts in Cast and World.</dd>
-<dt>Plans</dt><dd>Choose <b>Reveal spoilers</b> to inspect possible moves, open promises and the long view. The number out of ten estimates progress toward the goal. Judge the result by what the actors actually did.</dd>
+<dt>Story timeline</dt><dd>Check whether a cue or specialist hint reached the speaking prompt. Compare the resulting reply with the actual direction. Delivery alone cannot show whether the actor followed it.</dd>
+<dt>Plans</dt><dd>Choose <b>Show spoilers</b> to inspect the Director’s plans. For the next move, <b>Another</b> offers an alternative, <b>Edit</b> lets you supply the wording and <b>Drop</b> sets it aside.</dd>
 <dt>Swipe</dt><dd>When you regenerate a reply, the same speaker can reuse a delivered cue if the preceding scene and direction still match. This includes the second speaker in a group. Switching saved alternatives is local. The Director reads the selected swipe when you start typing or send your next line.</dd>
 <dt>Quiet</dt><dd>Try “Give me a little quiet for a minute, please.” A recognized request suppresses optional cues for that turn. Your latest instruction takes priority over an earlier plan.</dd>
-<dt>Pause</dt><dd>Stops automatic reviews and scene guidance. SillyTavern returns to its native lore selection. Closing the panel alone leaves V3 active.</dd>
+<dt>Pause</dt><dd>Stops automatic reviews and scene guidance. Your chat lorebook, Cast, Genre and Experience remain available to the writer. Closing the window leaves the Director active.</dd>
 </dl></section>
 
-<section id="changes"><h2>Keep the campaign current</h2>
-<p>When a fifth character joins, link their book, add them to the group and check their role in Cast. Choose <b>Feedback → Import new sources</b>. Existing books stay frozen at import. A later edit to the original book does not overwrite this campaign.</p>
-<div class="tablebox"><table><caption>Campaign updates</caption><thead><tr><th>Mode</th><th>What V3 can apply</th></tr></thead><tbody>
-<tr><th>Manual</th><td>You review each draft. Start here.</td></tr>
-<tr><th>Assisted</th><td>New keyed entries based on qualifying verbatim cast passages.</td></tr>
-<tr><th>Automatic</th><td>Also appends qualifying passages to existing entries.</td></tr>
+<section id="changes"><h2>Keep the story current</h2>
+<p>When another character joins, link their book and check their role in Cast. On sync, V3 looks for books it has yet to copy. Check <b>Lorebook → More</b> for the source and <b>Feedback</b> for missing books, conflicting details and changes to the originals.</p>
+<div class="tablebox"><table><caption>Where to make a correction</caption><thead><tr><th>Tab</th><th>What to do</th></tr></thead><tbody>
+<tr><th>Cast</th><td>Choose the actor and press <b>Edit</b> to correct a name, voice, relationship or lasting change. <b>Refresh profiles</b> asks the Director to reread the people.</td></tr>
+<tr><th>Lorebook</th><td>Check places, objects and established world facts. Use <b>Update now</b> for recent changes. Inspect the supporting passage before undoing a change.</td></tr>
+<tr><th>Feedback</th><td>Review a conflict before choosing which account to keep. <b>Compare lorebook with Cast</b> can help find a disagreement.</td></tr>
 </tbody></table></div>
-<p>Open <b>Feedback → Reveal spoilers</b> to compare the proposal with its evidence. Check names, timing, keys and filters, then choose <b>Apply to copy</b>. A merge keeps the first entry’s settings and disables the second entry in the copy. Review merges and rewrites yourself. <b>Undo latest revision</b> reverses the latest eligible change.</p>
-<p>Use Feedback to edit tracked entries. Direct edits in World Info can conflict with revision recovery. Swiping or editing a supporting turn can change which revisions apply. A fork gets a separate copy on activation.</p>
-<h3>Optional checks</h3>
-<p><b>Audit 30 entries</b> sends one batch and recent scene text to the Director. <b>Check serious consequences on Send</b> adds a pre-send request with the draft and recent messages. A warning lets you edit or send unchanged. Commands and third-party send shortcuts can bypass this check.</p>
+<p><b>One person, two names.</b> If Nell also goes by Pip, keep one actor and state the nickname in her entry. For example, write <code>Nell goes by Pip.</code> A shared job or surname alone does not establish an alias.</p>
+<p>After an edit, check the next reply and a swipe. If the writer misses a detail, inspect the actual prompt and the World Info budget. The Director respects entries switched off in World Info. When space runs out after a profile is re-enabled, some core traits can still be missing.</p>
+<h3>Optional draft check</h3>
+<p><b>Check serious consequences on Send</b> adds a request with your draft and recent messages. A warning lets you edit or send unchanged. Commands and some third-party send shortcuts can bypass the check.</p>
 <p class="note"><b>Before sharing a chat or book</b>, check its metadata. Private consultations, plans, source references and alternative outcomes can travel with exports. Spoiler controls only change what the panel displays.</p></section>
 
 <section id="skills"><h2>Eight specialist skills</h2>
-<p>V3 can send one short hint to the speaker. It checks the latest visible English action and up to two earlier messages, and can draw on the Director’s regular review. The hint needs no separate model call. Subtle wording and other languages can lead to a missed cue.</p>
+<p>A specialist hint can help the writer handle a particular exchange. It uses the current action or the Director’s review and needs no separate request. Wording and language can affect recognition.</p>
 <dl class="key skills">
 <dt>Social pressure</dt><dd>Show who has leverage, who is watching and what it costs an actor to push back or give way.</dd>
 <dt>Emotional disclosure</dt><dd>Give an actor room to decide how much to share when trust is at stake.</dd>
@@ -160,15 +172,15 @@
 
 <section id="fix"><h2>Troubleshooting</h2>
 <details><summary>The world card speaks as a person</summary><p>Check <b>Cast → Unified narrative</b>, confirm the active world card is <b>World + narrator</b> and keep it unmuted. Its name above a message is normal. If it acts inside the prose, inspect custom group instructions. V3 adjusts the exact default final speaker instruction and preserves custom text.</p></details>
-<details><summary>A character’s lorebook seems inactive</summary><p>Check the original link, then <b>Feedback → Sources</b>. Resolve any missing books. Import new bindings into an existing campaign. Verify that V3 is enabled and unpaused, that the entry is enabled, and that its keys, filters and scan depth match the current scene. Check the World Info budget and the actual prompt.</p></details>
+<details><summary>A character’s lorebook seems inactive</summary><p>Check the original link, then <b>Lorebook → More</b>. Use <b>Show spoilers</b> to see hidden entries. Verify the activation setting, keys, filters, scan depth and World Info budget. Look for the entry in the final prompt.</p></details>
 <details><summary>A character is present when they should be away</summary><p>Set that person to <b>Away</b> in Cast. If they can participate by phone, choose <b>Remote</b>. Correct conflicting group scenarios and return the setting to Auto once the scene catches up.</p></details>
 <details><summary>I get separate replies instead of one scene</summary><p>Use <b>Unified narrative</b>, select one unmuted narrator and send an ordinary player message. Manual speaker triggers override normal routing. Check that the Director is active in this chat.</p></details>
 <details><summary>V3 says Narrator V2 is active</summary><p>Use one Director per chat. If this is the chat you want to move to V3, turn off V2 there with <code>/director off</code>, then reopen the V3 panel.</p></details>
-<details><summary>Why did the Director miss a detail?</summary><p>Check the selected reply, then compare the Cast and World excerpts with the actual action. Alpha 30 reads up to 6,000 characters of the latest cast reply after filtering out bookkeeping and image markup. A model can still confuse an offer with a completed action. Correct the fact in private chat and use <b>Prepare story</b> to refresh the reading.</p></details>
+<details><summary>Why did the Director miss a detail?</summary><p>Check which reply or swipe is selected and what the writer received. A model can confuse a proposal with an event. Correct the actor in Cast or the record in Lorebook, then use <b>Review now</b> if the reading still needs to change.</p></details>
 <details><summary>What happens when Book or Image updates a reply?</summary><p>A late BaiBai Image tag keeps the reading for the same reply. A real story edit or a different swipe can change it. If BaiBai Book blocks a send, clear its missing summaries before continuing. The Director skips Book’s marked backlog notice.</p></details>
-<details><summary>How do I reduce extra requests?</summary><p>Ordinary replies and completed rounds trigger background reviews. Use <b>Pause</b> when you want to play without them. Keep Auto Mode off, leave pre-send checks disabled and run audits or new idea requests only when you need them.</p></details>
+<details><summary>How do I reduce extra requests?</summary><p>Use <b>Pause</b> to play without automatic reviews. Keep Auto Mode off. Leave the draft check disabled and ask for refreshed profiles or new ideas only when useful.</p></details>
 </section>
 </article></div></main>
-<footer><div class="wrap"><div><b>Director V3</b><br>Independent SillyTavern guide by <a href="https://github.com/fadust">fadust</a>. Screens use fictional data. <a href="https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.30">Release notes</a> · <a href="https://github.com/fadust/director-v3-guide">Guide source</a></div><a href="#top">Back to top</a></div></footer>
+<footer><div class="wrap"><div><b>Director V3</b><br>Independent SillyTavern guide by <a href="https://github.com/fadust">fadust</a>. Screens use fictional data. <a href="https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.33.1">Release notes</a> · <a href="https://github.com/fadust/director-v3-guide">Guide source</a></div><a href="#top">Back to top</a></div></footer>
 <dialog id="zoom" aria-label="Enlarged screenshot"><button autofocus>Close</button><img alt=""></dialog>
 </body></html>
