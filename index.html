@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Director V3 Alpha 33.2 Trial 4 · A field guide to SillyTavern group chats</title>
-<meta name="description" content="Install or update Director V3 Alpha 33.2 Trial 4 for SillyTavern. Follow a four-card group through Cast, its chat lorebook, player choices and swipes.">
+<title>Director V3 Alpha 34.6 R2 · A field guide to SillyTavern group chats</title>
+<meta name="description" content="Install or update Director V3 Alpha 34.6 R2 for SillyTavern. Follow a four-card group through Cast, its chat lorebook, player choices and swipes.">
 <meta name="theme-color" content="#092534">
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="images/mark.svg">
@@ -22,11 +22,11 @@
 <p>A field guide to Director V3 for SillyTavern. Bring a cast together in one scene and keep each character’s original lorebook intact.</p>
 <a class="primary" href="#start">Set up a group <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v15M4 11l6 6 6-6"/></svg></a>
 </div></div>
-<div class="edition"><div class="wrap"><b>Director V3 &nbsp;·&nbsp; Alpha 33.2 Trial 4</b><a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.33.2.trial.4/director-v3-3.0.0-alpha.33.2.trial.4.zip">Download ZIP</a></div></div>
+<div class="edition"><div class="wrap"><b>Director V3 &nbsp;·&nbsp; Alpha 34.6 R2</b><a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.34.6.r2/director-v3-3.0.0-alpha.34.6.r2.zip">Download ZIP</a></div></div>
 <div class="pages wrap">
 <aside><details open id="contents"><summary>In this guide</summary>
 <nav aria-label="Contents">
-<a href="#start">Quick start</a><a href="#connect">Install &amp; connect</a><a href="#cards">Cards &amp; books</a><a href="#group">Group settings</a><a href="#roles">Cast roles</a><a href="#campaign">Chat lorebook</a><a href="#play">First scene</a><a href="#experience">Choose an experience</a><a href="#turns">Turns &amp; swipes</a><a href="#changes">Lore updates</a><a href="#skills">Specialist skills</a><a href="#fix">Troubleshooting</a>
+<a href="#start">Quick start</a><a href="#connect">Install &amp; connect</a><a href="#cards">Cards &amp; books</a><a href="#group">Group settings</a><a href="#roles">Cast roles</a><a href="#campaign">Chat lorebook</a><a href="#play">First scene</a><a href="#experience">Choose an experience</a><a href="#activity">Activity &amp; plots</a><a href="#turns">Turns &amp; swipes</a><a href="#changes">Lore updates</a><a href="#skills">Specialist skills</a><a href="#fix">Troubleshooting</a>
 </nav></details></aside>
 <article>
 <section id="start"><h2>Quick start</h2>
@@ -45,14 +45,15 @@
 <section id="connect"><h2>Install and connect</h2>
 <p>Use SillyTavern 1.19.0 or later. For a new installation, open <b>Extensions → Install extension</b> and paste this repository URL.</p>
 <div class="sample"><button data-copy="install-url" hidden>Copy install URL</button><p id="install-url">https://github.com/fadust/<wbr>director-v3</p></div>
-<p>To install this specific version manually, <a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.33.2.trial.4/director-v3-3.0.0-alpha.33.2.trial.4.zip">download the Alpha 33.2 Trial 4 ZIP</a>. Extract the included <code>director-v3</code> folder into your SillyTavern user’s <code>extensions</code> directory. Check that <code>manifest.json</code> and <code>instructions.js</code> are directly inside that folder. Avoid a second nested <code>director-v3</code> folder.</p>
+<p>To install this specific version manually, <a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.34.6.r2/director-v3-3.0.0-alpha.34.6.r2.zip">download the Alpha 34.6 R2 ZIP</a>. Extract the included <code>director-v3</code> folder into your SillyTavern user’s <code>extensions</code> directory. Check that <code>manifest.json</code> and <code>instructions.js</code> are directly inside that folder. Avoid a second nested <code>director-v3</code> folder.</p>
 <h3 id="upgrade">Update an existing chat</h3>
 <ol class="steps">
 <li><b>Save your draft.</b> Wait for the current reply and any review to finish. Update through Extensions if you installed from GitHub. For a manual install, back up the extension folder and replace it with the one in the ZIP.</li>
 <li><b>Keep your story.</b> Leave your Cast, lorebooks, chats, settings and connection profiles in place. You can leave the Director enabled.</li>
-<li><b>Reload SillyTavern once.</b> Reopen the same chat. Check your experience, a familiar person in Cast and the source list in Lorebook. Trial 4 starts protecting earlier Cast edits when you open the chat.</li>
+<li><b>Reload SillyTavern once.</b> Reopen the same chat. Check your experience, a familiar person in Cast and the source list in Lorebook. Your earlier Cast corrections still apply.</li>
 </ol>
 <p class="note">A normal upgrade needs no reset. <b>Review now</b> asks for a fresh reading and may call your provider. Use it when the reading is out of date. Custom prompt edits stay in effect.</p>
+<p><b>Reset the Cast</b> is optional. It clears manual Cast edits in this chat and rebuilds people from the original cards and source lorebooks. The story, plans and chat lorebook stay in place. You have 15 seconds to undo a reset.</p>
 <p>For a new install, reload SillyTavern, open a chat and choose a persona. Click the floating clapperboard or open <b>Director V3</b> from Extensions. The gear opens Settings.</p>
 <dl class="key">
 <dt>Director connection</dt><dd>Choose a saved Chat Completion profile that can return JSON or keep the current connection. This model reads the story, proposes directions and answers private questions.</dd>
@@ -118,6 +119,21 @@
 <p>The Director can keep that goal in mind during an ordinary breakfast. A reason to act might be that Nell sees Kit packing the parcel without the route log. If Kit has already taken responsibility, let that choice play out. An unfinished goal alone cannot justify an interruption.</p>
 <p class="note"><b>Prefer a quiet scene?</b> Try “A slow morning in the print shop, with affectionate teasing and time to enjoy the rain.” A mood can stand on its own without a goal or deadline.</p>
 <p>Use <b>Edit experience</b> to change direction. <b>Ask for new ideas</b> runs another review and keeps your choice until you replace it. <b>Free play</b> clears the theme. These changes stay with this chat.</p>
+</section>
+<section id="activity"><h2>Set the Director’s activity</h2>
+<p>Open <b>Scene → Director activity</b>. Start at <b>3 · Balanced</b>. If you often have to introduce the next event yourself, try <b>4 · Active</b>. The slider applies to this chat at the next review. Moving it costs no extra request.</p>
+<dl class="key">
+<dt>1 · On call</dt><dd>Ask for direction when you want it. With no move waiting, the cast can respond on its own.</dd>
+<dt>2 · Reserved</dt><dd>Give priority to things that come due, such as Kit’s ferry departure.</dd>
+<dt>3 · Balanced</dt><dd>Let Nell and Kit finish a conversation that’s going somewhere. Pick up an open thread when they finish.</dd>
+<dt>4 · Active</dt><dd>A plausible connection can change the current exchange. A customer negotiating the print fee might recognize Kit from the ferry crew.</dd>
+<dt>5 · Restless</dt><dd>After you respond, another active plot can enter the exchange if it fits. For example, a dispute over who can sign for the proofs now matters because the ferry is boarding.</dd>
+</dl>
+<p>Open <b>Plans → Show spoilers</b> to see up to three plots tied to the experience. The Director can send one move at a time. If you stage the scene yourself, your direction takes priority. The cast and player decide how to respond.</p>
+<h3>Give the story a secret</h3>
+<p>Use <b>Scene → Hidden truth</b> for a fact you want discovered later. For example, Nell has already paid for Kit’s crossing. The Director can leave clues, or you can request <b>Reveal now</b> for the next eligible reply. The saved chat and Director model can read the fact. It is unencrypted, and the model may give a clue away early.</p>
+<p>Open <b>Scene → Story timeline</b> to read the selected branch by chapter. Expand a chapter to see what happened. <b>Show spoilers</b> adds the cue and the Director’s reading. A cue can reach the writer and still go unplayed.</p>
+<p>If the writer adds a recognized tracker, the Director reads up to 1,000 tokens of cleaned notes from the selected reply during the normal review. The story itself supplies the evidence for what happened.</p>
 </section>
 <section id="turns"><h2>Play, watch or swipe</h2>
 <p>Try the first line below. It gives Kit a concrete question and tells the narrator where Rowan stays.</p>
@@ -186,6 +202,6 @@
 <details><summary>How do I reduce extra requests?</summary><p>Use <b>Pause</b> to play without automatic reviews. Keep Auto Mode off. Leave the draft check disabled and ask for refreshed profiles or new ideas only when useful.</p></details>
 </section>
 </article></div></main>
-<footer><div class="wrap"><div><b>Director V3</b><br>Independent SillyTavern guide by <a href="https://github.com/fadust">fadust</a>. Screens use fictional data. <a href="https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.33.2.trial.4">Release notes</a> · <a href="https://github.com/fadust/director-v3-guide">Guide source</a></div><a href="#top">Back to top</a></div></footer>
+<footer><div class="wrap"><div><b>Director V3</b><br>Independent SillyTavern guide by <a href="https://github.com/fadust">fadust</a>. Screens use fictional data from Alpha 33.1. Later controls are described in the text. <a href="https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.34.6.r2">Release notes</a> · <a href="https://github.com/fadust/director-v3-guide">Guide source</a></div><a href="#top">Back to top</a></div></footer>
 <dialog id="zoom" aria-label="Enlarged screenshot"><button autofocus>Close</button><img alt=""></dialog>
 </body></html>
