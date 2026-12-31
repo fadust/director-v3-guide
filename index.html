@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Director V3 Alpha 34.7 R5 · A field guide to SillyTavern group chats</title>
-<meta name="description" content="Install or update Director V3 Alpha 34.7 R5 for SillyTavern. Follow a four-card group through Cast, its chat lorebook, player choices and swipes.">
+<title>Director V3 Alpha 34.8 R10 · A field guide to SillyTavern group chats</title>
+<meta name="description" content="Install or update Director V3 Alpha 34.8 R10 for SillyTavern. Follow a four-card group through Cast, its chat lorebook, player choices and swipes.">
 <meta name="theme-color" content="#092534">
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css"><link rel="icon" type="image/svg+xml" href="images/mark.svg">
@@ -22,7 +22,7 @@
 <p>A field guide to Director V3 for SillyTavern. Bring a cast together in one scene and keep each character’s original lorebook intact.</p>
 <a class="primary" href="#start">Set up a group <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10 2v15M4 11l6 6 6-6"/></svg></a>
 </div></div>
-<div class="edition"><div class="wrap"><b>Director V3 &nbsp;·&nbsp; Alpha 34.7 R5</b><a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.34.7.r5/director-v3-3.0.0-alpha.34.7.r5.zip">Download ZIP</a></div></div>
+<div class="edition"><div class="wrap"><b>Director V3 &nbsp;·&nbsp; Alpha 34.8 R10</b><a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.34.8.r10/director-v3-3.0.0-alpha.34.8.r10.zip">Download ZIP</a></div></div>
 <div class="pages wrap">
 <aside><details open id="contents"><summary>In this guide</summary>
 <nav aria-label="Contents">
@@ -45,7 +45,7 @@
 <section id="connect"><h2>Install and connect</h2>
 <p>Use SillyTavern 1.19.0 or later. For a new installation, open <b>Extensions → Install extension</b> and paste this repository URL.</p>
 <div class="sample"><button data-copy="install-url" hidden>Copy install URL</button><p id="install-url">https://github.com/fadust/<wbr>director-v3</p></div>
-<p>To install this specific version manually, <a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.34.7.r5/director-v3-3.0.0-alpha.34.7.r5.zip">download the Alpha 34.7 R5 ZIP</a>. Extract the included <code>director-v3</code> folder into your SillyTavern user’s <code>extensions</code> directory. Check that <code>manifest.json</code> and <code>instructions.js</code> are directly inside that folder. Avoid a second nested <code>director-v3</code> folder.</p>
+<p>To install this specific version manually, <a href="https://github.com/fadust/director-v3/releases/download/v3.0.0-alpha.34.8.r10/director-v3-3.0.0-alpha.34.8.r10.zip">download the Alpha 34.8 R10 ZIP</a>. Extract the included <code>director-v3</code> folder into your SillyTavern user’s <code>extensions</code> directory. Check that <code>manifest.json</code> and <code>instructions.js</code> are directly inside that folder. Avoid a second nested <code>director-v3</code> folder.</p>
 <h3 id="upgrade">Update an existing chat</h3>
 <ol class="steps">
 <li><b>Save your draft.</b> Wait for the current reply and any review to finish. Update through Extensions if you installed from GitHub. For a manual install, back up the extension folder and replace it with the one in the ZIP.</li>
@@ -103,6 +103,7 @@
 <p class="note"><b>Keep the original card links.</b> Leave the chat copy out of Global World Info. <b>More → Use the original lorebooks</b> switches this chat back to its sources while keeping its copy.</p>
 <figure><a href="images/feedback.png"><img src="images/feedback.png" width="748" height="726" loading="lazy" alt="The four entries for ferry, press, proofs and post office use trigger words."></a><figcaption>Choose Show spoilers to see hidden entries. Each row has its own activation setting.</figcaption></figure>
 <h3>What actually enters a reply?</h3>
+<p>In R10, read the status in <b>Lorebook</b> after a review. <b>No changes proposed</b> means the Director found nothing to add. <b>Awaiting review</b> means you have a decision to make. If an edit was left out, check the reason. For example, the line it would replace may already have changed.</p>
 <p>SillyTavern still applies trigger words, filters and the available World Info budget. A mention of the ferry can bring in its schedule. It gives nobody knowledge of what Ada is doing at the post office.</p>
 <p>Cast maintains current details for named actors. If an earlier Director record exists, the current information comes first and the older text provides background. When World Info drops a called actor, a short reminder can carry the missing facts. The direction itself stays focused on what the actor wants.</p></section>
 
@@ -130,6 +131,10 @@
 <dt>5 · Restless</dt><dd>After you respond, another active plot can enter the exchange if it fits. For example, a dispute over who can sign for the proofs now matters because the ferry is boarding.</dd>
 </dl>
 <p>Open <b>Plans → Show spoilers</b> to see up to three plots tied to the experience. The Director can send one move at a time. If you stage the scene yourself, your direction takes priority. The cast and player decide how to respond.</p>
+<h3 id="r10">What changed in Alpha 34.8 R10?</h3>
+<p>Suppose Kit hears at breakfast that the evening ferry is full. The news can reach him now. The departure belongs in <b>Plans</b> until later. If you walk back to the print shop, the Director can leave an unused dockside encounter behind.</p>
+<p>After a long overnight break, the next review checks your scene request against what actually happened. A request for tomorrow’s crossing can stay active. A party continuing past midnight can keep going. Standing guidance stays in place until you withdraw it.</p>
+<p>If Ada delivered a letter halfway through a long reply, the Director can now select that passage for review. Walking away afterwards tells it how you responded. The delivery still happened.</p>
 <h3>Give the story a secret</h3>
 <p>Use <b>Scene → Hidden truth</b> for a fact you want discovered later. For example, Nell has already paid for Kit’s crossing. The Director can leave clues, or you can request <b>Reveal now</b> for the next eligible reply. The saved chat and Director model can read the fact. It is unencrypted, and the model may give a clue away early.</p>
 <p>Open <b>Scene → Story timeline</b> to read the selected branch by chapter. Expand a chapter to see what happened. <b>Show spoilers</b> adds the cue and the Director’s reading. A cue can reach the writer and still go unplayed.</p>
@@ -212,6 +217,6 @@
 <details><summary>How do I reduce extra requests?</summary><p>Use <b>Pause</b> to play without automatic reviews. Keep Auto Mode off. Leave the draft check disabled and ask for refreshed profiles or new ideas only when useful.</p></details>
 </section>
 </article></div></main>
-<footer><div class="wrap"><div><b>Director V3</b><br>Independent SillyTavern guide by <a href="https://github.com/fadust">fadust</a>. Screens use fictional data from Alpha 33.1. Later controls are described in the text. <a href="https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.34.7.r5">Release notes</a> · <a href="https://github.com/fadust/director-v3-guide">Guide source</a></div><a href="#top">Back to top</a></div></footer>
+<footer><div class="wrap"><div><b>Director V3</b><br>Independent SillyTavern guide by <a href="https://github.com/fadust">fadust</a>. Screens use fictional data from Alpha 33.1. Later controls are described in the text. <a href="https://github.com/fadust/director-v3/releases/tag/v3.0.0-alpha.34.8.r10">Release notes</a> · <a href="https://github.com/fadust/director-v3-guide">Guide source</a></div><a href="#top">Back to top</a></div></footer>
 <dialog id="zoom" aria-label="Enlarged screenshot"><button autofocus>Close</button><img alt=""></dialog>
 </body></html>
